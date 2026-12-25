@@ -1,0 +1,9 @@
+'--	SQLI	8
+UNION+SELECT	SQLI	8
+OR+1=1	SQLI	8
+<script>	XSS	6
+../	TRAVERSAL	10
+cmd.exe	CMDI	10
+/etc/passwd	CMDI	10
+stealth-c2-server.net	C2	9
+Failed password	BRUTEFORCE	4
