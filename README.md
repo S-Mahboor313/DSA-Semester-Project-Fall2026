@@ -1,6 +1,6 @@
 # DFIR Log Parser & Triage Engine
 
-A console program written in C++ that parses network logs, filters out trusted traffic, detects known attack patterns and traffic floods, and produces an incident report.
+A console program written in C++ that utilizes various data structures and algorithms learned throughout the semester to parse network logs, filter out trusted traffic, detect known attack patterns and traffic floods, and produce a final incident report.
 
 ## Features
 
@@ -26,7 +26,7 @@ A console program written in C++ that parses network logs, filters out trusted t
 Requires the GCC compiler. From the project's root folder:
 
 ```bash
-g++ -std=c++17 *.cpp -o TriageEngine
+g++ *.cpp -o TriageEngine
 ./TriageEngine
 ```
 
